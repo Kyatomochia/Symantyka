@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Symantyka</title>
+    <style>
+        :root{
+            --gap: 16px;
+            --sidebar-width: 220px;
+            --border: 2px solid #000;
+            --bg-header: #f8f9fa;
+            --bg-nav: #e9ecef;
+            --bg-section: #f1f3f5;
+        }
+        *{box-sizing: border-box}
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #fff;
+            color: #111;
+        }
+        header, footer {
+            background-color: var(--bg-header);
+            font-weight: bold;
+            border: var(--border);
+            padding: 12px 16px;
+            text-align: center;
+        }
+
+        .layout {
+            display: grid;
+            grid-template-columns: var(--sidebar-width) 1fr;
+            gap: var(--gap);
+            padding: var(--gap);
+            align-items: start;
+        }
+
+        nav {
+            background: var(--bg-nav);
+            border: var(--border);
+            display: flex;
+            flex-direction: column;
+            height: fit-content;
+        }
+
+        .nav-item {
+            background: var(--bg-section);
+            border: var(--border);
+            text-align: center;
+        }
+
+        main {
+            border: var(--border);
+            background: #fff;
+        }
+
+        .blok-glowny {
+            border: var(--border);
+            background: var(--bg-section);
+        }
+
+        .sections {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .sections > section {
+            background: #fff;
+            border: var(--border);
+        }
+    </style>
+</head>
+<body>
+    <header>Blok nagłówkowy</header>
+    <div class="layout">
+        <nav>
+            <aside class="nav-item">Blok 1</div>
+            <aside class="nav-item">Blok 2</div>
+            <aside class="nav-item">Blok 3</div>
+        </nav>
+
+        <main>
+            <div class="blok-glowny">
+                Blok główny
+                <div class="sections">
+                    <section id="s1">Sekcja 1</section>
+                    <section id="s2">Sekcja 2</section>
+                    <section id="s3">Sekcja 3</section>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <footer>Blok stopki</footer>
+</body>
+</html>
